@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow
+logs/
+CancerNet_backup/
+
+# Dataset
+IDC_Dataset_Extracted/
+
+# Environment
+.venv/
+venv/
+.env
