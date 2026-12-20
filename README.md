@@ -44,5 +44,3 @@ This project is developed for educational purposes and is not intended for clini
 
 ## Dataset
 The IDC histopathology dataset is not included in this repository due to its size.
-## Dataset
-The IDC histopathology dataset is not included in this repository due to its size. 
